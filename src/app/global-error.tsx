@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • aster";
+  return "Error • Stream";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

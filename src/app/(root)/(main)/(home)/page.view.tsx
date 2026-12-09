@@ -4,8 +4,7 @@ import type { PageViewInput } from "../../../types";
 import type { Schemas } from "./schemas";
 
 import { StreamControlWidget } from "../../../../client/core/components/stream-control-widget";
-import { LoadingWidget } from "../../../../common/core/components/generic/loading-widget";
-import { Hydrated } from "../../../../isomorphic/generic/components/hydrated";
+import { Page } from "../../../../common/core/components/generic/page";
 import { orpcServerSideQueryClient } from "../../../../server/orpc/vars/clients";
 import { getQueryClient } from "../../../../server/query/lib/get-query-client";
 
@@ -27,9 +26,9 @@ export async function HomePageView({}: PageViewInput<
 
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
-      <Hydrated fallback={<LoadingWidget />}>
+      <Page>
         <StreamControlWidget />
-      </Hydrated>
+      </Page>
     </HydrationBoundary>
   );
 }

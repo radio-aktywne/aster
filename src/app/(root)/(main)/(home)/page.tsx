@@ -18,7 +18,7 @@ async function getTitle({}: PageMetadataUtilityInput<
   typeof Schemas.Path,
   typeof Schemas.Query
 >) {
-  return msg({ message: "aster" });
+  return msg({ message: "Stream" });
 }
 
 export async function generateMetadata({

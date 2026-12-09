@@ -8,7 +8,7 @@ import { Metadata } from "../../isomorphic/metadata/components/metadata";
 import { RootErrorView } from "./error.view";
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return msg({ message: "Error • aster" });
+  return msg({ message: "Error • Stream" });
 }
 
 export default function RootError({ reset }: ErrorInput) {
