@@ -1,7 +1,7 @@
 "use client";
 
 import { msg } from "@lingui/core/macro";
-import { Stack, Title } from "@mantine/core";
+import { PageHeader } from "@radio-aktywne/ui";
 import { useMutation, useSuspenseQuery } from "@tanstack/react-query";
 import { useCallback, useMemo } from "react";
 
@@ -43,7 +43,7 @@ export function StreamControlWidget({}: StreamControlWidgetInput) {
           await removeCurrentPlaylistMutation.mutateAsync();
 
           notifications.success({
-            message: msg({ message: "Changes saved successfully" }),
+            message: msg({ message: "Settings updated" }),
           });
 
           return { values: { playlist: null } };
@@ -53,7 +53,7 @@ export function StreamControlWidget({}: StreamControlWidgetInput) {
           });
 
           notifications.success({
-            message: msg({ message: "Changes saved successfully" }),
+            message: msg({ message: "Settings updated" }),
           });
 
           return { values: { playlist: id } };
@@ -90,15 +90,13 @@ export function StreamControlWidget({}: StreamControlWidgetInput) {
   }, [notifications.error]);
 
   return (
-    <Stack gap="xl" h="100%" w="100%">
-      <Title ta="center">
-        {localization.localize(msg({ message: "Stream Control" }))}
-      </Title>
+    <>
+      <PageHeader title={localization.localize(msg({ message: "Stream" }))} />
       <StreamControlForm
         initialValues={initialValues}
         onError={handleError}
         onSubmit={handleSave}
       />
-    </Stack>
+    </>
   );
 }

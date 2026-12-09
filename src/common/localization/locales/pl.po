@@ -17,109 +17,138 @@ msgstr ""
 msgid "/"
 msgstr "/"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:59
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:29
+msgid "Access denied"
+msgstr "Brak dostępu"
+
+#: src/isomorphic/identity/components/identity-widget/main.tsx:53
 msgid "Account"
 msgstr "Konto"
 
+#: src/isomorphic/identity/components/identity-widget/main.tsx:56
+msgid "All apps"
+msgstr "Wszystkie aplikacje"
+
 #: src/client/core/components/stream-control-widget/main.tsx:74
-#: src/client/example/components/example-widget/main.tsx:50
+#: src/client/example/components/example-widget/main.tsx:51
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
-
-#: src/isomorphic/identity/components/identity-widget/main.tsx:54
-msgid "Apps"
-msgstr "Aplikacje"
-
-#: src/app/(root)/(main)/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
-msgid "aster"
-msgstr "aster"
 
 #: src/app/(root)/layout.tsx:39
 msgid "Broadcast composing app 🧼"
 msgstr "Broadcast composing app 🧼"
 
-#: src/client/core/components/stream-control-widget/main.tsx:46
-#: src/client/core/components/stream-control-widget/main.tsx:56
-msgid "Changes saved successfully"
-msgstr "Zmiany zostały pomyślnie zapisane"
+#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:61
+msgid "Default playlist"
+msgstr "Playlista domyślna"
 
 #: src/client/example/components/example-widget/components/example-form/main.tsx:34
 msgid "Enter some value"
 msgstr "Wprowadź jakąś wartość"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:40
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:22
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:17
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:20
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:23
 msgid "Error"
 msgstr "Błąd"
 
 #: src/app/(root)/error.tsx:11
-msgid "Error • aster"
-msgstr "Błąd • aster"
+msgid "Error • Stream"
+msgstr "Błąd • Transmisja"
+
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:18
+msgid "Error 403"
+msgstr "Błąd 403"
+
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:19
+msgid "Error 404"
+msgstr "Błąd 404"
+
+#: src/client/example/components/example-widget/main.tsx:71
+msgid "Example"
+msgstr "Przykład"
 
 #: src/app/(root)/forbidden.tsx:10
-msgid "Forbidden • aster"
-msgstr "Brak dostępu • aster"
+msgid "Forbidden • Stream"
+msgstr "Brak dostępu • Transmisja"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:51
-msgid "Info"
-msgstr "Informacja"
+#: src/client/example/components/example-widget/main.tsx:73
+msgid "Form"
+msgstr "Formularz"
+
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:35
+msgid "Home page"
+msgstr "Strona główna"
 
 #: src/client/core/components/stream-control-widget/main.tsx:63
 #: src/client/core/components/stream-control-widget/main.tsx:89
-#: src/client/example/components/example-widget/main.tsx:39
-#: src/client/example/components/example-widget/main.tsx:60
+#: src/client/example/components/example-widget/main.tsx:40
+#: src/client/example/components/example-widget/main.tsx:61
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:65
+#: src/isomorphic/identity/components/identity-widget/main.tsx:60
 msgid "Logout"
 msgstr "Wyloguj się"
 
 #: src/app/(root)/not-found.tsx:15
-msgid "Not Found • aster"
-msgstr "Nie znaleziono • aster"
+msgid "Not Found • Stream"
+msgstr "Nie znaleziono • Transmisja"
 
-#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:15
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:30
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:49
-msgid "Playlist"
-msgstr "Playlista"
+#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:58
+msgid "Plays when nothing is on air"
+msgstr "Gra, gdy nic nie jest nadawane"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:32
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:60
+#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:47
 msgid "Save"
 msgstr "Zapisz"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:16
+#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:63
+msgid "Select playlist"
+msgstr "Wybierz playlistę"
+
+#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:52
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: src/client/core/components/stream-control-widget/main.tsx:46
+#: src/client/core/components/stream-control-widget/main.tsx:56
+msgid "Settings updated"
+msgstr "Zaktualizowano ustawienia"
+
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:27
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
-#: src/client/core/components/stream-control-widget/main.tsx:95
-msgid "Stream Control"
-msgstr "Sterowanie transmisją"
+#: src/app/(root)/(main)/(home)/page.tsx:21
+#: src/app/(root)/layout.tsx:45
+#: src/client/core/components/stream-control-widget/main.tsx:94
+msgid "Stream"
+msgstr "Transmisja"
 
 #: src/client/example/components/example-widget/components/example-form/main.tsx:40
 msgid "Submit"
 msgstr "Wyślij"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:62
-msgid "Success"
-msgstr "Sukces"
-
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:73
-msgid "Warning"
-msgstr "Ostrzeżenie"
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:27
+msgid "This page doesn't exist"
+msgstr "Ta strona nie istnieje"
 
 #: src/server/orpc/vars/procedures/vars/example/vars/validate/main.ts:29
 msgid "Why did the chicken cross the road? To get to the other side."
 msgstr "Dlaczego kura przeszła przez ulicę? Żeby dostać się na drugą stronę."
 
-#: src/isomorphic/access/components/forbidden-widget/main.tsx:16
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:26
 msgid "You are not allowed to access this page"
 msgstr "Nie masz dostępu do tej strony"
 

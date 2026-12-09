@@ -1,7 +1,7 @@
 import { msg } from "@lingui/core/macro";
-import { Button, Select } from "@mantine/core";
+import { Button, Container, Group, Select } from "@mantine/core";
+import { Panel } from "@radio-aktywne/ui";
 import { useSuspenseQuery } from "@tanstack/react-query";
-import { isString } from "es-toolkit/predicate";
 
 import type { StreamControlFormInput } from "./types";
 
@@ -39,26 +39,33 @@ export function StreamControlForm({
   );
 
   return (
-    <form onSubmit={handleFormSubmit} style={{ display: "contents" }}>
-      <Select
-        data={playlistSelectData}
-        errorProps={{
-          title: [form.getInputProps("playlist").error].find(isString),
-        }}
-        key={form.key("playlist")}
-        label={localization.localize(msg({ message: "Playlist" }))}
-        required={true}
-        styles={{ error: { position: "absolute" } }}
-        {...form.getInputProps("playlist")}
-      />
-      <Button
-        loading={submitting}
-        mt="auto"
-        style={{ flexShrink: 0 }}
-        type="submit"
-      >
-        {localization.localize(msg({ message: "Save" }))}
-      </Button>
-    </form>
+    <Panel
+      component="form"
+      footer={
+        <Group justify="flex-end">
+          <Button loading={submitting} type="submit">
+            {localization.localize(msg({ message: "Save" }))}
+          </Button>
+        </Group>
+      }
+      onSubmit={handleFormSubmit}
+      title={localization.localize(msg({ message: "Settings" }))}
+    >
+      <Container my="auto" py="md" size="xs" w="100%">
+        <Select
+          data={playlistSelectData}
+          description={localization.localize(
+            msg({ message: "Plays when nothing is on air" }),
+          )}
+          key={form.key("playlist")}
+          label={localization.localize(msg({ message: "Default playlist" }))}
+          placeholder={localization.localize(
+            msg({ message: "Select playlist" }),
+          )}
+          required={true}
+          {...form.getInputProps("playlist")}
+        />
+      </Container>
+    </Panel>
   );
 }
