@@ -5,9 +5,9 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 
 import type { StreamControlFormInput } from "./types";
 
-import { useForm } from "../../../../../../isomorphic/core/hooks/use-form";
-import { useLocalization } from "../../../../../../isomorphic/localization/hooks/use-localization";
-import { orpcClientSideQueryClient } from "../../../../../orpc/vars/clients";
+import { orpcClientSideQueryClient } from "../../../../../../client/orpc/vars/clients";
+import { useLocalization } from "../../../../../localization/hooks/use-localization";
+import { useForm } from "../../../../hooks/use-form";
 import { Schemas } from "./schemas";
 
 export function StreamControlForm({

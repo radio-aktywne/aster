@@ -11,7 +11,7 @@ import type {
   UseFormSubmitInput,
   UseFormSubmitOutput,
   UseFormSubmitSuccessOutput,
-} from "../../../../../../isomorphic/core/hooks/use-form";
+} from "../../../../hooks/use-form";
 import type { Schemas } from "./schemas";
 
 export type StreamControlFormInputSchema = typeof Schemas.Input;
