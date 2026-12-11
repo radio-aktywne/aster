@@ -3,8 +3,8 @@ import { dehydrate, HydrationBoundary } from "@tanstack/react-query";
 import type { PageViewInput } from "../../../types";
 import type { Schemas } from "./schemas";
 
-import { StreamControlWidget } from "../../../../client/core/components/stream-control-widget";
 import { Page } from "../../../../common/core/components/generic/page";
+import { StreamControlWidget } from "../../../../isomorphic/core/components/stream-control-widget";
 import { orpcServerSideQueryClient } from "../../../../server/orpc/vars/clients";
 import { getQueryClient } from "../../../../server/query/lib/get-query-client";
 

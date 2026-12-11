@@ -8,11 +8,11 @@ import { useCallback, useMemo } from "react";
 import type { StreamControlFormSubmitInput } from "./components/stream-control-form";
 import type { StreamControlWidgetInput } from "./types";
 
+import { orpcClientSideQueryClient } from "../../../../client/orpc/vars/clients";
 import { getValidationIssue } from "../../../../common/orpc/lib/get-validation-issue";
 import { isOrpcDefinedError } from "../../../../common/orpc/lib/is-orpc-defined-error";
-import { useLocalization } from "../../../../isomorphic/localization/hooks/use-localization";
-import { useNotifications } from "../../../../isomorphic/notifications/hooks/use-notifications";
-import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
+import { useLocalization } from "../../../localization/hooks/use-localization";
+import { useNotifications } from "../../../notifications/hooks/use-notifications";
 import { StreamControlForm } from "./components/stream-control-form";
 
 export function StreamControlWidget({}: StreamControlWidgetInput) {

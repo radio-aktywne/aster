@@ -29,9 +29,9 @@ msgstr "Konto"
 msgid "All apps"
 msgstr "Wszystkie aplikacje"
 
-#: src/client/core/components/stream-control-widget/main.tsx:74
 #: src/client/example/components/example-widget/main.tsx:51
 #: src/isomorphic/core/components/generic/error-widget/main.tsx:24
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:74
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
@@ -39,7 +39,7 @@ msgstr "Wystąpił nieoczekiwany błąd"
 msgid "Broadcast composing app 🧼"
 msgstr "Broadcast composing app 🧼"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:61
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:61
 msgid "Default playlist"
 msgstr "Playlista domyślna"
 
@@ -82,10 +82,10 @@ msgstr "Formularz"
 msgid "Home page"
 msgstr "Strona główna"
 
-#: src/client/core/components/stream-control-widget/main.tsx:63
-#: src/client/core/components/stream-control-widget/main.tsx:89
 #: src/client/example/components/example-widget/main.tsx:40
 #: src/client/example/components/example-widget/main.tsx:61
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:63
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:89
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
@@ -101,7 +101,7 @@ msgstr "Nie znaleziono • Transmisja"
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:58
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:58
 msgid "Plays when nothing is on air"
 msgstr "Gra, gdy nic nie jest nadawane"
 
@@ -109,20 +109,20 @@ msgstr "Gra, gdy nic nie jest nadawane"
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:47
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:47
 msgid "Save"
 msgstr "Zapisz"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:63
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:63
 msgid "Select playlist"
 msgstr "Wybierz playlistę"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:52
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:52
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: src/client/core/components/stream-control-widget/main.tsx:46
-#: src/client/core/components/stream-control-widget/main.tsx:56
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:46
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:56
 msgid "Settings updated"
 msgstr "Zaktualizowano ustawienia"
 
@@ -132,7 +132,7 @@ msgstr "Coś poszło nie tak"
 
 #: src/app/(root)/(main)/(home)/page.tsx:21
 #: src/app/(root)/layout.tsx:45
-#: src/client/core/components/stream-control-widget/main.tsx:94
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:94
 msgid "Stream"
 msgstr "Transmisja"
 

@@ -29,9 +29,9 @@ msgstr "Account"
 msgid "All apps"
 msgstr "All apps"
 
-#: src/client/core/components/stream-control-widget/main.tsx:74
 #: src/client/example/components/example-widget/main.tsx:51
 #: src/isomorphic/core/components/generic/error-widget/main.tsx:24
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:74
 msgid "An unexpected error occurred"
 msgstr "An unexpected error occurred"
 
@@ -39,7 +39,7 @@ msgstr "An unexpected error occurred"
 msgid "Broadcast composing app 🧼"
 msgstr "Broadcast composing app 🧼"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:61
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:61
 msgid "Default playlist"
 msgstr "Default playlist"
 
@@ -82,10 +82,10 @@ msgstr "Form"
 msgid "Home page"
 msgstr "Home page"
 
-#: src/client/core/components/stream-control-widget/main.tsx:63
-#: src/client/core/components/stream-control-widget/main.tsx:89
 #: src/client/example/components/example-widget/main.tsx:40
 #: src/client/example/components/example-widget/main.tsx:61
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:63
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:89
 msgid "Invalid input"
 msgstr "Invalid input"
 
@@ -101,7 +101,7 @@ msgstr "Not Found • Stream"
 msgid "Page not found"
 msgstr "Page not found"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:58
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:58
 msgid "Plays when nothing is on air"
 msgstr "Plays when nothing is on air"
 
@@ -109,20 +109,20 @@ msgstr "Plays when nothing is on air"
 msgid "Retry"
 msgstr "Retry"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:47
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:47
 msgid "Save"
 msgstr "Save"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:63
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:63
 msgid "Select playlist"
 msgstr "Select playlist"
 
-#: src/client/core/components/stream-control-widget/components/stream-control-form/main.tsx:52
+#: src/isomorphic/core/components/stream-control-widget/components/stream-control-form/main.tsx:52
 msgid "Settings"
 msgstr "Settings"
 
-#: src/client/core/components/stream-control-widget/main.tsx:46
-#: src/client/core/components/stream-control-widget/main.tsx:56
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:46
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:56
 msgid "Settings updated"
 msgstr "Settings updated"
 
@@ -132,7 +132,7 @@ msgstr "Something went wrong"
 
 #: src/app/(root)/(main)/(home)/page.tsx:21
 #: src/app/(root)/layout.tsx:45
-#: src/client/core/components/stream-control-widget/main.tsx:94
+#: src/isomorphic/core/components/stream-control-widget/main.tsx:94
 msgid "Stream"
 msgstr "Stream"
 
