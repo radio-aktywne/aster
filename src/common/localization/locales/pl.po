@@ -35,7 +35,7 @@ msgstr "Wszystkie aplikacje"
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast composing app 🧼"
 msgstr "Broadcast composing app 🧼"
 
@@ -130,8 +130,8 @@ msgstr "Zaktualizowano ustawienia"
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
-#: src/app/(root)/(main)/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
+#: src/app/(root)/(main)/(home)/page.tsx:20
+#: src/app/(root)/layout.tsx:44
 #: src/isomorphic/core/components/stream-control-widget/main.tsx:94
 msgid "Stream"
 msgstr "Transmisja"
